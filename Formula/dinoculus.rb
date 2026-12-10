@@ -5,23 +5,23 @@ class Dinoculus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.0/dinoculus-aarch64-apple-darwin.tar.xz"
-      sha256 "94d601aa9c3c71f1bb6b817c7b738ad9ead4e8adbe496e9d74f5eeec3cc4ae26"
+      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.1/dinoculus-aarch64-apple-darwin.tar.xz"
+      sha256 "81da75259d56ac1e3539f0220158a0148a5b180f5d8166f5bb91bbf259b6dbdf"
     end
     on_intel do
-      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.0/dinoculus-x86_64-apple-darwin.tar.xz"
-      sha256 "57917cb0a08e0ad8d9e13ed15cb8b78104b132cd4516a582888626d68eb3aedd"
+      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.1/dinoculus-x86_64-apple-darwin.tar.xz"
+      sha256 "ad1a60be3310112165239131910e1e7b49333b156db9ef7444d14746091d2408"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.0/dinoculus-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "793edc6ef58893b1b2601e2fe488f2a32236c45ff526ada206837b675258ba74"
+      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.1/dinoculus-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5235d47f475193014d56c91990ae2fd2428f3efc6a885df6d5ed8c43f1bb4763"
     end
     on_intel do
-      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.0/dinoculus-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "edb4fcee327b713bf08fb39e2fb29750ab4416f1ce53d13dddb1542f942966bd"
+      url "https://github.com/Poyoman39/dinoculus/releases/download/v0.8.1/dinoculus-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "67cb25d86015cbdc1674726d2eb79d0e98d3b1299096a17c617d0e4d76fec28c"
     end
   end
 
