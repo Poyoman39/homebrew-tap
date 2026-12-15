@@ -5,23 +5,23 @@ class Rexomp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Poyoman39/rexomp/releases/download/v1.42.0/rexomp-aarch64-apple-darwin.tar.xz"
-      sha256 "dbbab95d7e8a1f1e0d406ec9ae54b46ece26c23733fe0d0c70744311fa383114"
+      url "https://github.com/Poyoman39/rexomp/releases/download/v1.43.0/rexomp-aarch64-apple-darwin.tar.xz"
+      sha256 "246cd3d5c6acb5b4f159564e17269b4903a6cde8d0f988e868df74cdcb5f876a"
     end
     on_intel do
-      url "https://github.com/Poyoman39/rexomp/releases/download/v1.42.0/rexomp-x86_64-apple-darwin.tar.xz"
-      sha256 "d1e7d5b3c56e15b57a53944c1e45657b9145823c605f67f8bb4239dd4c5e0ddd"
+      url "https://github.com/Poyoman39/rexomp/releases/download/v1.43.0/rexomp-x86_64-apple-darwin.tar.xz"
+      sha256 "db46b3299c0617e6c8d13cd852c23a9a70a26dfa4eb89be335dbfb1831b3b9a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Poyoman39/rexomp/releases/download/v1.42.0/rexomp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e91e26697bc4cb05a50b066680aeef1d0967dc3f9a9c00ec66bc6aae60d1feac"
+      url "https://github.com/Poyoman39/rexomp/releases/download/v1.43.0/rexomp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9c275e1c408f8e63765c512b7c650371b8e7d26fdd91665bc6292fe5659c1d65"
     end
     on_intel do
-      url "https://github.com/Poyoman39/rexomp/releases/download/v1.42.0/rexomp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "22e2923a5795686be0b15a479c05adc07874b7fa3c666c8b6be9f841b2fbbf55"
+      url "https://github.com/Poyoman39/rexomp/releases/download/v1.43.0/rexomp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f6c6662c807468c4e4942652f85618d953b3ca59342d649bf005fe997e5a94a7"
     end
   end
 
